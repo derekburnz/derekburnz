@@ -8,22 +8,11 @@ Fourth-year Bachelor of Information Technology (Networking) student at Carleton 
 
 [**FairShuffle**](https://github.com/derekburnz/fairshuffle) is a Windows 11 system tray app that gives a Spotify playlist a true uniform random shuffle. Spotify's built-in shuffle is not uniformly random, so FairShuffle rewrites the playlist's order itself with a Fisher-Yates shuffle and a cryptographically secure random source.
 
-- **Secure sign-in.** OAuth 2.0 Authorization Code with PKCE, so there is no client secret anywhere. The refresh token lives only in Windows Credential Manager, and logs mask tokens before anything is written.
-- **Safe writes.** Every shuffle backs up the current order first, writes through the Spotify Web API, reads the playlist back to verify nothing was lost or duplicated, and can be undone.
-- **Tested for fairness.** A chi-square test checks that every possible order comes up equally often, and the tests run against a fake Spotify so CI never touches the real API.
-- **A real team workflow.** Protected `main`, every change through a pull request linked to an issue, Conventional Commits, CI on Windows (ruff, pyright, pytest), gitleaks secret scanning, Dependabot, milestones, a project board and SemVer releases (v0.1.0 to v0.4.0 so far).
-
 Stack: Python 3.14, PySide6 (Qt), uv, GitHub Actions.
 
 ### Built with Claude Code and AI agents
 
-I build FairShuffle with [Claude Code](https://claude.com/claude-code) as an AI pair programmer, and I set it up the way an engineering team would set up a new hire: with clear rules, specialists and guardrails. Everything lives in the repo's [`.claude/`](https://github.com/derekburnz/fairshuffle/tree/main/.claude) folder and [`CLAUDE.md`](https://github.com/derekburnz/fairshuffle/blob/main/CLAUDE.md).
-
-- **Specialist subagents.** A security reviewer checks every pull request before merge, a test engineer writes tests, an API researcher verifies Spotify facts against the official docs before any code depends on them, plus a docs writer and a UI designer.
-- **Skills.** Reusable playbooks for shipping a change end to end, writing phase reports, presenting decisions and keeping verified Spotify API notes.
-- **Hooks and permissions.** A hook formats Python after every edit, and permission rules block the agent from reading secrets, force-pushing or tagging releases without my approval.
-- **MCP connectors and remote control.** The agent works with GitHub through the GitHub MCP server and runs tests on my Windows PC through Remote Control.
-- **Human in the loop.** I make every design decision. The agent brings options with a recommendation, and over 80 decisions are logged in [`DECISIONS.md`](https://github.com/derekburnz/fairshuffle/blob/main/docs/planning/DECISIONS.md).
+(https://github.com/derekburnz/fairshuffle/tree/main/.claude) folder and [`CLAUDE.md`](https://github.com/derekburnz/fairshuffle/blob/main/CLAUDE.md).
 
 ## Skills
 
