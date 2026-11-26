@@ -12,8 +12,6 @@ Stack: Python 3.14, PySide6 (Qt), uv, GitHub Actions.
 
 ### Built with Claude Code and AI agents
 
-(https://github.com/derekburnz/fairshuffle/tree/main/.claude) folder and [`CLAUDE.md`](https://github.com/derekburnz/fairshuffle/blob/main/CLAUDE.md).
-
 ## Skills
 
 **Networking:** routing, switching, BGP, MPLS, enterprise IT administration<br>
