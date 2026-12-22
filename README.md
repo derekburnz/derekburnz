@@ -2,23 +2,32 @@
 
 Fourth-year Bachelor of Information Technology (Networking) student at Carleton University in Ottawa, Ontario, graduating April 2028.
 
-**Looking for New Grad Roles for April 2028** in Linux, DevOps, networking, software engineering or software development.
+**Looking for new grad roles starting April 2028** in Linux, DevOps, networking, software engineering or software development.
 
-## Currently building: FairShuffle
+## Projects
 
-[**FairShuffle**](https://github.com/derekburnz/fairshuffle) is a Windows 11 system tray app that gives a Spotify playlist a true uniform random shuffle. Spotify's built-in shuffle is not uniformly random, so FairShuffle rewrites the playlist's order itself with a Fisher-Yates shuffle and a cryptographically secure random source.
+- **[FairShuffle](https://github.com/derekburnz/fairshuffle):** a Windows 11 system tray app that gives a Spotify playlist a true uniform random shuffle, using a Fisher-Yates shuffle and a cryptographically secure random source. Python, PySide6 (Qt), uv and GitHub Actions. Version 1.0 released December 2026.
+- **[Job Applying Bot](https://github.com/derekburnz/Job-Applying-Bot):** an open-source AI job search assistant that finds postings, tailors a resume and cover letter for each job you pick and applies for you. Claude agents, Python, pytest and GitHub Actions.
 
-Stack: Python 3.14, PySide6 (Qt), uv, GitHub Actions.
-
-### Built with Claude Code and AI agents
+Both are built with Claude Code and AI agents. I set the direction and make the design and product decisions.
 
 ## Skills
 
-**Networking:** routing, switching, BGP, MPLS, enterprise IT administration<br>
-**Languages:** Python, JavaScript, Batch<br>
-**Machine learning:** PyTorch, graph neural networks<br>
-**DevOps and tools:** Git, GitHub Actions, Docker, uv, pre-commit<br>
-**AI-assisted engineering:** Claude Code, subagents, skills, hooks, MCP servers
+| Area | Skills |
+|---|---|
+| Networking | Routing and switching, BGP, MPLS, Nokia SR OS, Cisco IOS |
+| Systems | Linux administration, Proxmox, enterprise IT administration |
+| Languages | Python, JavaScript, Batch |
+| DevOps and tools | Git, GitHub Actions, Docker, uv, pre-commit |
+| Machine learning | PyTorch, graph neural networks |
+| AI-assisted engineering | Claude Code, subagents, skills, hooks, MCP servers |
+
+## Certifications
+
+- Ciena Routing and Switching - Associate (CRS-A)
+- Claude Code Certificate (Anthropic)
+- CCNA (in progress)
+- Nokia Certified Network Routing Specialist I (NRS I) (in progress)
 
 ## Contact
 
