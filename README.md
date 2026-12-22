@@ -2,7 +2,7 @@
 
 Fourth-year Bachelor of Information Technology (Networking) student at Carleton University in Ottawa, Ontario, graduating April 2028.
 
-**Looking for co-op roles for Winter 2027 (January) and Summer 2027** in Linux, DevOps, networking, software engineering or software development.
+**Looking for New Grad Roles for April 2028** in Linux, DevOps, networking, software engineering or software development.
 
 ## Currently building: FairShuffle
 
