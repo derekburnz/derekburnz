@@ -17,7 +17,7 @@ Both are built with Claude Code and AI agents. I set the direction and make the 
 |---|---|
 | Networking | Routing and switching, BGP, MPLS, Nokia SR OS, Cisco IOS |
 | Systems | Linux administration, Proxmox, enterprise IT administration |
-| Languages | Python, JavaScript, Batch |
+| Languages | Python, C/C++, JavaScript, Batch |
 | DevOps and tools | Git, GitHub Actions, Docker, uv, pre-commit |
 | Machine learning | PyTorch, graph neural networks |
 | AI-assisted engineering | Claude Code, subagents, skills, hooks, MCP servers |
