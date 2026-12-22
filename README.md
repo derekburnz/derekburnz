@@ -31,4 +31,4 @@ Both are built with Claude Code and AI agents. I set the direction and make the 
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/derek-burns-) · [257335.burns@gmail.com](mailto:257335.burns@gmail.com)
+[Resume (PDF)](https://github.com/derekburnz/derekburnz/blob/main/Derek-Burns-Resume.pdf) · [LinkedIn](https://linkedin.com/in/derek-burns-) · [257335.burns@gmail.com](mailto:257335.burns@gmail.com)
